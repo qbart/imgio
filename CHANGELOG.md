@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (2026-12-24)
+
+- vas 0.48.0.
+
 ## 0.2.0 (2026-11-22)
 
 - CI image comparison: `metrics::Thresholds`; `imgio compare` limits, directories, JSON,
